@@ -1,0 +1,8 @@
+Username: kjn
+Category: c
+Correct answers: 5
+Incorrect answers: 1
+Percentage: 83.33%
+Date: 2026-03-09
+Time: 09:37:20.448732100
+
